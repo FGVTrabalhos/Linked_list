@@ -68,17 +68,7 @@ void print_list_reverse(node_t* list){
 }
 
 
-node_t* reverse(node_t* list){
-    return reverse_aux(list, NULL);
-}
-
-
-node_t* reverse_aux(node_t* list, node_t* cur){
-    if (list == NULL)
-        return cur;
-    cur = insert(list->valor, cur);
-    return reverse_aux(list->next, cur);
-}
+// Exemplo de resolução:
 
 
 node_t* reverse_inplace(node_t* list){
